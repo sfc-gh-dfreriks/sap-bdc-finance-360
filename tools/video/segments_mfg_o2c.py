@@ -77,6 +77,7 @@ def days(x):
 ov = F["overview"]["kpis"]
 stg = F["overview"]["stages"]
 fu = F["fulfillment"]
+sh = F["shipments"]["kpis"]
 rc = F["receivables"]
 co = F["collections"]
 ca = F["cash_application"]["kpis"]
@@ -91,6 +92,7 @@ NAV = {
     "overview": "Executive Dashboard",
     "orders": "Order Book & Quotes",
     "fulfillment": "Fulfillment & OTIF",
+    "shipments": "Shipments in Motion",
     "receivables": "Receivables & DSO",
     "collections": "Collections & Disputes",
     "cash": "Cash Application",
@@ -149,6 +151,18 @@ SEGMENTS = [
         ),
         popup=dict(title="Fulfillment & OTIF · all history", figure=f"{fu['kpis']['otif_pct']:.1f}%",
                    body=f"Monterrey {mty['otif_pct']:.1f}% · top cause: {fu['missCauses'][0]['name'].lower()}."),
+    ),
+    dict(
+        id="03s_shipments", page="shipments", actions=[("wait", 2500), ("click_button", "Americas"), ("wait", 1500)],
+        narration=(
+            f"Shipments in motion. [[slnc 300]] A real-time visibility feed tracks every shipment on the road, "
+            f"[[slnc 200]] with its GPS position and a predicted arrival against the appointment. "
+            f"[[slnc 300]] {sh['in_transit']} are in transit today, [[slnc 200]] and {sh['delayed']} are already "
+            f"running late, [[slnc 200]] worth {money(sh['delayed_value'])}. [[slnc 250]] Red means call the customer now."
+        ),
+        popup=dict(title="Shipments in Motion · 30 Sep 2026", figure=f"{sh['delayed']} delayed",
+                   body=f"{sh['in_transit']} in transit ({fig(sh['in_transit_value'])}) · {sh['early']} early · "
+                        f"{sh['on_time']} on time."),
     ),
     dict(
         id="04_dso", page="receivables", actions=[("wait", 1000)],

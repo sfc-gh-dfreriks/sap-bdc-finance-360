@@ -223,6 +223,120 @@ DOMAINS = {
             ("Built on", "SAP and non-SAP sources · Snowflake · dbt · Cortex"),
         ],
     ),
+    "mfg_sce": dict(
+        wait_loaded=True,
+        minutes="7½",  # length after the silence post-trim
+        segments="segments_mfg_sce",
+        app="http://localhost:5204/",
+        work=pathlib.Path("/tmp/mfg_sce_video"),
+        out=HOME / "Documents" / "SAP" / "Supply_Chain_Enterprise_Presales_Kit" / "Supply_Chain_Enterprise_Walkthrough.mp4",
+        title="Supply Chain Enterprise",
+        subtitle="SAP ECC and S/4HANA together\nplus planning, MES, WMS, carriers and risk",
+        tagline="synthetic data · every figure read from gold",
+        links=[
+            ("Public demo", "sfc-gh-dfreriks.github.io/mfg-supply-chain-enterprise-public"),
+            ("Source and documentation", "github.com/sfc-gh-dfreriks/mfg-use-cases"),
+            ("Built on", "SAP and non-SAP sources · Snowflake · dbt · Cortex"),
+        ],
+    ),
+    "mfg_p2p": dict(
+        segments="segments_mfg_p2p",
+        app="http://localhost:5195/",
+        work=pathlib.Path("/tmp/mfg_p2p_video"),
+        out=HOME / "Documents" / "SAP" / "Procure_to_Pay_Presales_Kit" / "Procure_to_Pay_Walkthrough.mp4",
+        title="Procure to Pay",
+        subtitle="Any SAP (ECC, S/4HANA, BW or BDC)\nplus procurement suite, AP automation and bank",
+        tagline="synthetic data · every figure read from the live app",
+        links=[
+            ("Public demo", "sfc-gh-dfreriks.github.io/mfg-procure-to-pay-public"),
+            ("Source and documentation", "github.com/sfc-gh-dfreriks/mfg-use-cases"),
+            ("Built on", "SAP and non-SAP sources · Snowflake · dbt · Cortex"),
+        ],
+    ),
+    "oge_hydrocarbon": dict(
+        wait_loaded=True,
+        segments="segments_oge_hydrocarbon",
+        app="http://localhost:5196/",
+        work=pathlib.Path("/tmp/oge_hydrocarbon_video"),
+        out=HOME / "Documents" / "SAP" / "Hydrocarbon_Accounting_Presales_Kit" / "hydrocarbon_demo.mp4",
+        title="Hydrocarbon Accounting",
+        subtitle="Any SAP (ECC, S/4HANA, BW or BDC)\nWellhead to owner check",
+        tagline="synthetic data · every figure read from the live app",
+        links=[
+            ("Live demo", "sfc-gh-dfreriks.github.io/mfg-hydrocarbon-accounting-public"),
+            ("Built on", "SAP and non-SAP sources · Snowflake · dbt · Cortex"),
+        ],
+    ),
+    "oge_asset_integrity": dict(
+        wait_loaded=True,
+        segments="segments_oge_asset_integrity",
+        app="http://localhost:5197/",
+        work=pathlib.Path("/tmp/oge_asset_integrity_video"),
+        out=HOME / "Documents" / "SAP" / "Asset_Integrity_Presales_Kit" / "asset_integrity_demo.mp4",
+        title="Asset Integrity & Reliability",
+        subtitle="Any SAP (ECC, S/4HANA, BW or BDC)\nSAP PM plus historian, inspection and LDAR",
+        tagline="synthetic data · every figure read from the live app",
+        links=[
+            ("Live demo", "sfc-gh-dfreriks.github.io/mfg-asset-integrity-public"),
+            ("Built on", "SAP and non-SAP sources · Snowflake · dbt · Cortex"),
+        ],
+    ),
+    "oge_downstream_margin": dict(
+        wait_loaded=True,
+        segments="segments_oge_downstream_margin",
+        app="http://localhost:5200/",
+        work=pathlib.Path("/tmp/oge_downstream_margin_video"),
+        out=HOME / "Documents" / "SAP" / "Downstream_Margin_Presales_Kit" / "downstream_margin_demo.mp4",
+        title="Downstream Margin",
+        subtitle="Any SAP (ECC, S/4HANA, BW or BDC)\nSAP IS-Oil plus trading and market prices",
+        tagline="synthetic data · every figure read from the live app",
+        links=[
+            ("Live demo", "sfc-gh-dfreriks.github.io/mfg-downstream-margin-public"),
+            ("Built on", "SAP and non-SAP sources · Snowflake · dbt · Cortex"),
+        ],
+    ),
+    "oge_emissions_mrv": dict(
+        wait_loaded=True,
+        segments="segments_oge_emissions_mrv",
+        app="http://localhost:5201/",
+        work=pathlib.Path("/tmp/oge_emissions_mrv_video"),
+        out=HOME / "Documents" / "SAP" / "Emissions_MRV_Presales_Kit" / "emissions_mrv_demo.mp4",
+        title="Emissions MRV",
+        subtitle="Any SAP (ECC, S/4HANA, BW or BDC)\nSAP estimates plus CEMS and satellite measurement",
+        tagline="synthetic data · every figure read from the live app",
+        links=[
+            ("Live demo", "sfc-gh-dfreriks.github.io/mfg-emissions-mrv-public"),
+            ("Built on", "SAP and non-SAP sources · Snowflake · dbt · Cortex"),
+        ],
+    ),
+    "oge_jv_exchange": dict(
+        wait_loaded=True,
+        segments="segments_oge_jv_exchange",
+        app="http://localhost:5198/",
+        work=pathlib.Path("/tmp/oge_jv_exchange_video"),
+        out=HOME / "Documents" / "SAP" / "JV_Partner_Exchange_Presales_Kit" / "jv_exchange_demo.mp4",
+        title="JV Partner Exchange",
+        subtitle="Any SAP (ECC, S/4HANA, BW or BDC)\nSAP JVA plus partner portal, shared on Snowflake",
+        tagline="synthetic data · every figure read from the live app",
+        links=[
+            ("Live demo", "sfc-gh-dfreriks.github.io/mfg-jv-partner-exchange-public"),
+            ("Built on", "SAP and non-SAP sources · Snowflake · dbt · Cortex"),
+        ],
+    ),
+    "oge_utilities_m2c": dict(
+        wait_loaded=True,
+        segments="segments_oge_utilities_m2c",
+        app="http://localhost:5203/",
+        work=pathlib.Path("/tmp/oge_utilities_m2c_video"),
+        out=HOME / "Documents" / "SAP" / "Utilities_Meter_to_Cash_Presales_Kit" / "utilities_m2c_demo.mp4",
+        title="Utilities Meter-to-Cash",
+        subtitle="Any SAP (ECC, S/4HANA, BW or BDC)\nSAP IS-U and FI-CA, meter to bank in seven stages",
+        tagline="synthetic data · every figure read from the live app",
+        links=[
+            ("Live demo", "sfc-gh-dfreriks.github.io/mfg-utilities-m2c-public"),
+            ("Built on", "SAP and non-SAP sources · Snowflake · dbt · Cortex"),
+        ],
+    ),
 }
 
 W, H = 1600, 1000              # browser viewport
@@ -559,8 +673,9 @@ def phase_cards():
         s["card"] = list(card(s["popup"], d / f"{s['id']}.png"))
     (work() / "timeline.json").write_text(json.dumps(tl, indent=2))
     mins = tl["total"] / 60
+    # Videos whose silences are cut after assembly set minutes= in DOMAINS, since the timeline is pre-trim.
     title_card(d / "_title.png",
-               f"A narrated walkthrough · {mins:.0f} minutes · "
+               f"A narrated walkthrough · {CFG.get('minutes', f'{mins:.0f}')} minutes · "
                + CFG.get("tagline", "every figure computed live, not illustrative"))
     end_card(d / "_end.png")
     print(f"  {len(tl['segments'])} caption cards + title + end card")
@@ -622,6 +737,14 @@ def phase_capture():
                 if NAV.get(s["page"]):
                     pg.get_by_role("button", name=NAV[s["page"]], exact=True).first.click()  # first = sidebar; page tabs may repeat the label
                     pg.wait_for_timeout(700)    # just long enough for the page to paint
+                    if CFG.get("wait_loaded"):
+                        # Live-query apps render skeleton cards (animate-pulse) until data
+                        # arrives; recording them shows empty grey boxes. Hold until gone.
+                        try:
+                            pg.wait_for_function("!document.querySelector('main .animate-pulse')", timeout=15000)
+                            pg.wait_for_timeout(400)
+                        except Exception:
+                            print(f"    note: {s['page']} still loading after 15 s")
                 cur_page = s["page"]
 
             # Actions up to the last non-"wait" step must finish before the line
@@ -734,6 +857,12 @@ def do_action(pg, act):
             pg.get_by_text(act[1], exact=False).first.wait_for(timeout=act[2] if len(act) > 2 else 90000)
         except Exception:  # noqa: BLE001 - keep recording; the still check catches it
             print(f"  ! wait_for_text timed out: {act[1]!r}")
+        pg.wait_for_timeout(800)
+    elif kind == "wait_for_css":              # ("wait_for_css", selector, timeout_ms) — e.g. a live Cortex answer
+        try:
+            pg.locator(act[1]).first.wait_for(timeout=act[2] if len(act) > 2 else 90000)
+        except Exception:  # noqa: BLE001 - keep recording; the still check catches it
+            print(f"  ! wait_for_css timed out: {act[1]!r}")
         pg.wait_for_timeout(800)
     else:
         raise ValueError(f"unknown action {act!r}")

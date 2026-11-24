@@ -39,7 +39,9 @@ def words(n):
 
 def _decimal(x, places):
     """3.28 -> 'three point two eight'."""
-    s = f"{x:.{places}f}".rstrip("0").rstrip(".")
+    s = f"{x:.{places}f}"
+    if "." in s:  # never strip zeros from a whole number ("110" -> "11")
+        s = s.rstrip("0").rstrip(".")
     whole, _, frac = s.partition(".")
     out = words(int(whole))
     if frac:

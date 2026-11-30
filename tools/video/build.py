@@ -239,6 +239,22 @@ DOMAINS = {
             ("Built on", "SAP and non-SAP sources · Snowflake · dbt · Cortex"),
         ],
     ),
+    "mfg_fe": dict(
+        wait_loaded=True,
+        minutes="9",  # length after the silence post-trim
+        segments="segments_mfg_fe",
+        app="http://localhost:5205/",
+        work=pathlib.Path("/tmp/mfg_fe_video"),
+        out=HOME / "Documents" / "SAP" / "Finance_Enterprise_Presales_Kit" / "Finance_Enterprise_Walkthrough.mp4",
+        title="Finance Enterprise",
+        subtitle="SAP S/4HANA and ECC together\nplus reconciliation, close, treasury, audit and subledgers",
+        tagline="synthetic data · every figure read from gold",
+        links=[
+            ("Public demo", "sfc-gh-dfreriks.github.io/mfg-finance-enterprise-public"),
+            ("Source and documentation", "github.com/sfc-gh-dfreriks/mfg-use-cases"),
+            ("Built on", "SAP and non-SAP sources · Snowflake · dbt · Cortex"),
+        ],
+    ),
     "mfg_p2p": dict(
         segments="segments_mfg_p2p",
         app="http://localhost:5195/",

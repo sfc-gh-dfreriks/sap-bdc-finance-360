@@ -255,6 +255,21 @@ DOMAINS = {
             ("Built on", "SAP and non-SAP sources · Snowflake · dbt · Cortex"),
         ],
     ),
+    "mfg_wce": dict(
+        wait_loaded=True,
+        minutes="6",
+        segments="segments_mfg_wce",
+        app="http://localhost:5206/",
+        work=pathlib.Path("/tmp/mfg_wce_video"),
+        out=HOME / "Documents" / "SAP" / "Presales_Kits" / "Working_Capital_Enterprise_Presales_Kit" / "Working_Capital_Enterprise_Walkthrough.mp4",
+        title="Working Capital Enterprise",
+        subtitle="SAP S/4HANA and ECC together\nplus AR automation, SCF, treasury, bank and planning",
+        tagline="synthetic data · every figure read from gold",
+        links=[
+            ("Public demo", "sfc-gh-dfreriks.github.io/mfg-working-capital-enterprise-public"),
+            ("Built on", "SAP and non-SAP sources · Snowflake · dbt · Cortex"),
+        ],
+    ),
     "mfg_p2p": dict(
         segments="segments_mfg_p2p",
         app="http://localhost:5195/",

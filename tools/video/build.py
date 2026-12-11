@@ -285,6 +285,21 @@ DOMAINS = {
             ("Built on", "SAP and non-SAP sources · Snowflake · dbt · Cortex"),
         ],
     ),
+    "mfg_hce": dict(
+        wait_loaded=True,
+        minutes="5",
+        segments="segments_mfg_hce",
+        app="http://localhost:5215/",
+        work=pathlib.Path("/tmp/mfg_hce_video"),
+        out=HOME / "Documents" / "SAP" / "Presales_Kits" / "People_Enterprise_Presales_Kit" / "People_Enterprise_Walkthrough.mp4",
+        title="People Enterprise",
+        subtitle="SAP HCM and SuccessFactors together\nplus payroll, time, recruiting and survey",
+        tagline="synthetic data · every figure read from gold",
+        links=[
+            ("Public demo", "sfc-gh-dfreriks.github.io/mfg-people-enterprise-public"),
+            ("Built on", "SAP and non-SAP sources · Snowflake · dbt · Cortex"),
+        ],
+    ),
     "mfg_wce": dict(
         wait_loaded=True,
         minutes="6",

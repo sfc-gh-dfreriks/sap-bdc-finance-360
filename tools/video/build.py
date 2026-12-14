@@ -285,6 +285,20 @@ DOMAINS = {
             ("Built on", "SAP and non-SAP sources · Snowflake · dbt · Cortex"),
         ],
     ),
+    "lite_acme_o2c": dict(
+        segments="segments_lite_acme_o2c",
+        app="http://localhost:5220/",
+        work=pathlib.Path("/tmp/lite_acme_o2c_video"),
+        out=HOME / "Documents" / "SAP" / "Lite_Acme_O2C_Demo" / "Warp_Core_Lite_Acme_O2C_Walkthrough.mp4",
+        title="Warp Core Lite",
+        subtitle="Orders to Cash for Acme Corporation\nbranded and published in minutes",
+        tagline="Acme Corporation is a fictional customer · the template is never changed",
+        links=[
+            ("Use case", "Orders to Cash (manufacturing use case 09)"),
+            ("Source", "github.com/sfc-gh-dfreriks/mfg-use-cases · apps/warp_core_lite"),
+            ("Built on", "Warp Core packager · Snowflake · dbt · Cortex"),
+        ],
+    ),
     "mfg_hce": dict(
         wait_loaded=True,
         minutes="5",
@@ -910,6 +924,15 @@ def do_action(pg, act):
             " e.dispatchEvent(new Event('input', {bubbles: true})); e.dispatchEvent(new Event('change', {bubbles: true})); }",
             str(act[2]))
         pg.wait_for_timeout(900)
+    elif kind == "upload":                    # ("upload", file-input selector, path) — e.g. a hidden logo picker
+        pg.locator(act[1]).first.set_input_files(act[2])
+        pg.wait_for_timeout(1200)
+    elif kind == "set_color":                 # ("set_color", nth color input, "#rrggbb") — drive a React colour picker
+        pg.locator("input[type=color]").nth(act[1]).evaluate(
+            "(e, v) => { Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(e, v);"
+            " e.dispatchEvent(new Event('input', {bubbles: true})); e.dispatchEvent(new Event('change', {bubbles: true})); }",
+            act[2])
+        pg.wait_for_timeout(450)
     # ---- actions used by multi-app videos (e.g. Snowsight + two apps) ----
     elif kind == "goto":                      # ("goto", url[, settle_ms])
         pg.goto(act[1], wait_until="domcontentloaded")

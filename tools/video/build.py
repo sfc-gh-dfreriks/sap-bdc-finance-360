@@ -117,7 +117,7 @@ DOMAINS = {
             ("Live application",
              "eszht4-sfsenorthamerica-dfreriks-aws1-w2.snowflakecomputing.app"),
             ("Public demo",
-             "sfc-gh-dfreriks.github.io/working-capital-360-public"),
+             "sfc-gh-dfreriks.github.io/sap-bdc-working-capital-public"),
             ("Built on",
              "SAP BDC zero-copy shares · Snowflake · Cortex Analyst"),
         ],

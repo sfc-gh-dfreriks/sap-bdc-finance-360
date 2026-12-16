@@ -58,7 +58,7 @@ SEGMENTS = [
             "enterprise core. [[slnc 300]] Each app is a module that adds only what it alone owns."
         ),
         popup=dict(title="Master ontology", figure="32 classes · 17 relations",
-                   body="Shared upper classes in the core; one module per 360 app."),
+                   body="Shared upper classes in the core; one module per SAP BDC app."),
     ),
     dict(
         id="03_supplier", page="suppliers", actions=[("wait", 1200)],
@@ -132,7 +132,7 @@ SEGMENTS = [
             "and two product lines have no other maker."
         ),
         popup=dict(title="Mitigation & Recovery", figure="55% protected",
-                   body="Levers from Supply Chain 360 data; anything assumed is labelled."),
+                   body="Levers from Supply Chain data; anything assumed is labelled."),
     ),
     dict(
         id="07c_lineage", page="lineage", actions=[("wait", 1500), ("scroll", 520), ("wait", 900)],
@@ -142,7 +142,7 @@ SEGMENTS = [
             "with demo enrichment labelled as such."
         ),
         popup=dict(title="BDC Lineage", figure="6 data products",
-                   body="Data product → 360 app → enterprise ontology."),
+                   body="Data product → SAP BDC app → enterprise ontology."),
     ),
     dict(
         id="08_ask", page="ask",

@@ -1,6 +1,6 @@
 # 1. Concepts
 
-What Finance 360 is, what the SAP Business Data Cloud share actually provides,
+What Finance is, what the SAP Business Data Cloud share actually provides,
 and which financial questions this data can and cannot answer.
 
 All figures in this handbook were verified against the live account on
@@ -20,7 +20,7 @@ The usual response is a nightly extract into a warehouse-native star schema.
 That works, and it also means the numbers in the report are a copy whose
 freshness is a property of the pipeline rather than of the source.
 
-Finance 360 takes the other route: **the SAP objects stay where they are** and
+Finance takes the other route: **the SAP objects stay where they are** and
 Snowflake reads them in place through a share. There is no extract step, so
 there is no extract to be stale.
 

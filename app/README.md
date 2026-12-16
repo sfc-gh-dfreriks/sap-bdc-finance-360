@@ -1,6 +1,6 @@
-# SAP Finance 360
+# SAP Finance
 
-A self-contained Snowflake Native App that runs the **SAP BDC Finance 360**
+A self-contained Snowflake Native App that runs the **SAP BDC Finance**
 dashboard (React + Express) on Snowpark Container Services.
 
 ## What's inside

@@ -1,4 +1,4 @@
-"""Script for the SAP People 360 narrated walkthrough.
+"""Script for the SAP People narrated walkthrough.
 
 One entry per beat. Each carries the narration (which sets the segment's length),
 the caption card copy, and the actions that put the app in the right state.
@@ -66,7 +66,7 @@ SEGMENTS = [
             "real. It's a synthetic dataset. No names, no real records, invented "
             "identifiers."
         ),
-        popup=dict(title="SAP People 360", figure="1,292 active",
+        popup=dict(title="SAP People", figure="1,292 active",
                    body="Twelve departments across three companies — read from an "
                         "SAP BDC workforce share. Synthetic data: no real employees."),
     ),

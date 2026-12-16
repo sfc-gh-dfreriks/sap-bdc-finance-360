@@ -1,6 +1,6 @@
-# Architecture — SAP BDC Finance 360
+# Architecture — SAP BDC Finance
 
-Finance 360 is built on a **medallion architecture** that sits entirely inside
+Finance is built on a **medallion architecture** that sits entirely inside
 Snowflake and reads SAP data via **SAP Business Data Cloud (BDC) zero-copy
 shares**. No ETL pipelines, no data extraction, full SAP business context
 preserved.

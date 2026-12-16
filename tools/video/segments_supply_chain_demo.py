@@ -1,4 +1,4 @@
-"""Script for the SAP Supply Chain demo: Snowsight -> Supply Chain 360 -> Supply Chain Ontology.
+"""Script for the SAP Supply Chain demo: Snowsight -> Supply Chain -> Supply Chain Ontology.
 
 One entry per beat. Each carries the narration (which sets the segment's length),
 the caption card copy, the app it runs in, and the actions that put that app in
@@ -10,7 +10,7 @@ figures spelled out, `[[slnc n]]` pauses where a person would breathe.
 FIGURES are what the apps return on their default views, pulled on 2026-10-06:
   * Snowsight: connector SAP_BDC_CONNECT_ZC, Connected; 9 data products shared,
     9 mounted, 0 errors (SalesBillOfMaterial mounted 2026-10-06 12:15) (e.g. CUSTOMER_V1, 11 tables).
-  * Supply Chain 360 /api/overview (all 5 plants): 20 production orders, OEE 83.5%,
+  * Supply Chain /api/overview (all 5 plants): 20 production orders, OEE 83.5%,
     on-time delivery 89.5% (average of plant monthly KPIs), yield 82.6%,
     scrap 2.02%, inventory turns 8.5.
   * Cortex Analyst, "What is the overall on-time delivery rate?": 68.0% across
@@ -28,7 +28,7 @@ FIGURES are what the apps return on their default views, pulled on 2026-10-06:
     Components: 10 Critical, 15 Watch of 48; e.g. San Jose vacuum chamber 3 days of
     cover vs 28-day lead time. OPS_EXT is representative demo data, said on screen.
 
-HONESTY BEAT: Supply Chain 360's L0 objects are BDC-shaped native tables that
+HONESTY BEAT: Supply Chain's L0 objects are BDC-shaped native tables that
 follow the SAP BDC data product structures; they are not the mounted zero-copy
 shares shown in Snowsight. The lineage segment says so.
 """
@@ -37,7 +37,7 @@ SNOWSIGHT = "https://app.snowflake.com/sfsenorthamerica/dfreriks_aws1_w2/"
 
 # Page ids are prefixed by app because both apps have an "overview".
 NAV = {
-    # Supply Chain 360
+    # Supply Chain
     "sc_overview": "Executive Dashboard",
     "sc_optimization": "SC Optimization",
     "sc_forecasting": "SC Forecasting",
@@ -99,7 +99,7 @@ SEGMENTS = [
                         "e.g. CUSTOMER_V1 with 11 tables. 0 errors."),
     ),
 
-    # ------------------------------------------------------- Supply Chain 360
+    # ------------------------------------------------------- Supply Chain
     dict(
         id="03_sc_overview", app="sc360", page="sc_overview", actions=[("wait", 1500)],
         narration=(

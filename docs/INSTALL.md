@@ -1,4 +1,4 @@
-# Install & Deploy — SAP BDC Finance 360
+# Install & Deploy — SAP BDC Finance
 
 Two ways to stand this up:
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the Finance 360 markdown documentation set as branded Word documents.
+"""Render the Finance markdown documentation set as branded Word documents.
 
 Produces one .docx per source file plus a single combined handbook with a
 contents page, into <repo>/docs/docx/ — nine files for eight sources.
@@ -58,7 +58,7 @@ SOURCES = [
     ("docs/08-semantic-layer.md",    "Semantic layer",    "08"),
 ]
 
-BRAND = "SAP BDC Finance 360"
+BRAND = "SAP BDC Finance"
 MONO = "Consolas"
 CODE_FILL = "F4F6F8"
 

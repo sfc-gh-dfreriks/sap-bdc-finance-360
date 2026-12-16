@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a narrated walkthrough video for a SAP BDC 360 application.
+"""Build a narrated walkthrough video for a SAP BDC application.
 
 One builder, three domains. `--domain finance`, `--domain sales` and
 `--domain people` differ only in their DOMAINS entry and their segment script; the
@@ -46,7 +46,7 @@ DOMAINS = {
         app="http://localhost:5175/",
         work=pathlib.Path("/tmp/finance_video"),
         out=HOME / "Documents" / "SAP" / "SAP_Finance_360_Walkthrough.mp4",
-        title="SAP Finance 360",
+        title="SAP Finance",
         subtitle="Closing the books on SAP data that never moved",
         links=[
             ("Live application",
@@ -62,7 +62,7 @@ DOMAINS = {
         app="http://localhost:5180/",
         work=pathlib.Path("/tmp/people_video"),
         out=HOME / "Documents" / "SAP" / "SAP_People_360_Walkthrough.mp4",
-        title="SAP People 360",
+        title="SAP People",
         subtitle="Workforce Analytics on SAP BDC Data\nusing BDC Connect Zero Copy",
         links=[
             ("Live application",
@@ -78,7 +78,7 @@ DOMAINS = {
         app="http://localhost:5176/",
         work=pathlib.Path("/tmp/sales_video"),
         out=HOME / "Documents" / "SAP" / "SAP_Sales_360_Walkthrough.mp4",
-        title="SAP Sales 360",
+        title="SAP Sales",
         subtitle="Pipeline, quota and forecast on live SAP data",
         links=[
             ("Live application",
@@ -94,7 +94,7 @@ DOMAINS = {
         app="http://localhost:5181/",
         work=pathlib.Path("/tmp/spend_video"),
         out=HOME / "Documents" / "SAP" / "SAP_Spend_360_Walkthrough.mp4",
-        title="SAP Spend 360",
+        title="SAP Spend",
         subtitle="Spend Intelligence on SAP BDC Data\nusing BDC Connect Zero Copy",
         links=[
             ("Live application",
@@ -110,7 +110,7 @@ DOMAINS = {
         app="http://localhost:5185/",
         work=pathlib.Path("/tmp/wc_video"),
         out=HOME / "Documents" / "SAP" / "Working_Capital_360_Presales_Kit" / "SAP_Working_Capital_360_Walkthrough.mp4",
-        title="SAP Working Capital 360",
+        title="SAP Working Capital",
         subtitle="Working Capital Insights on SAP BDC Data\nusing BDC Connect Zero Copy",
         tagline="real BDC journal lines, with flagged demo enrichment",
         links=[
@@ -128,7 +128,7 @@ DOMAINS = {
         work=pathlib.Path("/tmp/enterprise_video"),
         out=HOME / "Documents" / "SAP" / "Enterprise_Ontology_Presales_Kit" / "SAP_Enterprise_Ontology_Walkthrough.mp4",
         title="SAP Enterprise Ontology",
-        subtitle="One ontology across six SAP BDC 360 apps",
+        subtitle="One ontology across six SAP BDC apps",
         tagline="golden records from a labelled demo crosswalk",
         links=[
             ("Public demo", "sfc-gh-dfreriks.github.io/enterprise-ontology"),
@@ -142,7 +142,7 @@ DOMAINS = {
         work=pathlib.Path("/tmp/enterprise_deep_video"),
         out=HOME / "Documents" / "SAP" / "Enterprise_Ontology_Presales_Kit" / "SAP_Enterprise_Ontology_Deep_Dive.mp4",
         title="SAP Enterprise Ontology — Deep Dive",
-        subtitle="Managing the organisation across six SAP BDC 360 apps",
+        subtitle="Managing the organisation across six SAP BDC apps",
         tagline="scenario modelling · management use cases · Cortex",
         links=[
             ("Public demo", "sfc-gh-dfreriks.github.io/enterprise-ontology"),
@@ -182,14 +182,14 @@ DOMAINS = {
         storage_state=HOME / ".snowflake" / "video" / "snowsight_state.json",
         work=pathlib.Path("/tmp/sc_demo_video"),
         out=HOME / "Documents" / "SAP" / "SAP_Supply_Chain_360_Demo.mp4",
-        title="SAP Supply Chain 360 on SAP BDC",
+        title="SAP Supply Chain on SAP BDC",
         subtitle="Zero-copy SAP data to\nAI-driven supply chain decisions",
-        tagline="Snowsight, Supply Chain 360 and the Supply Chain Ontology",
+        tagline="Snowsight, Supply Chain and the Supply Chain Ontology",
         links=[
             ("Zero-copy connection",
              "Snowsight · Ingestion · Zero-Copy · SAP_BDC_CONNECT_ZC"),
             ("Supply chain apps",
-             "Supply Chain 360 · Supply Chain Ontology (Scenario Studio)"),
+             "Supply Chain · Supply Chain Ontology (Scenario Studio)"),
             ("Built on",
              "SAP BDC Connect · Snowflake · Cortex Analyst · knowledge graph"),
         ],

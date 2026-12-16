@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Create a region-scoped ORGANIZATION LISTING for the Finance 360 Native App.
+Create a region-scoped ORGANIZATION LISTING for the Finance Native App.
 
 Organization listings (organization_profile INTERNAL) publish the app to all
 internal accounts in your org. Scoping access_regions to a SINGLE region avoids
@@ -23,7 +23,7 @@ from cryptography.hazmat.backends import default_backend
 PKG = "FINANCE_360_PKG"
 LISTING = "FINANCE_360_ORG"
 CONTACT = os.environ.get("LISTING_CONTACT", "you@example.com")
-DESC = ("Self-contained SAP Finance 360 dashboard (React + Express on Snowpark Container Services) "
+DESC = ("Self-contained SAP Finance dashboard (React + Express on Snowpark Container Services) "
         "with bundled data. The Ask Cortex page, and the 'Ask Cortex about <page>' button on every "
         "data page, have Snowflake Cortex (AI_COMPLETE) analyse the live figures for that page and recommend "
         "actions. The app opens on the Executive Dashboard. "
@@ -45,7 +45,7 @@ def connect(conn_name, **kw):
 
 
 def create(target, region, wh):
-    manifest = f'''title: "SAP Finance 360"
+    manifest = f'''title: "SAP Finance"
 description: "{DESC}"
 organization_profile: "INTERNAL"
 organization_targets:

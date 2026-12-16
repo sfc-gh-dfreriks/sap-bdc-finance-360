@@ -454,7 +454,7 @@ SEGMENTS = [
                     "products, [[slnc 150]] through the three sixty app that curates each one, [[slnc 150]] into the "
                     "objects the ontology reads, [[slnc 200]] straight from Snowflake's own dependency graph."),
          popup=dict(title="BDC Lineage", figure="6 data products",
-                    body="Data product → 360 app → enterprise ontology.")),
+                    body="Data product → SAP BDC app → enterprise ontology.")),
     dict(id="59b_lineage_honest", page="lineage", actions=[("scroll", 900), W],
          narration=("And it is honest about the rest. [[slnc 250]] C R M data in Sales comes from an export, [[slnc 150]] "
                     "Supply Chain uses B D C shaped tables, [[slnc 150]] and demo enrichment is labelled as demo "

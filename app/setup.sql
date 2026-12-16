@@ -1,5 +1,5 @@
 -- =====================================================================
--- SAP Finance 360 Native App — SELF-CONTAINED setup script
+-- SAP Finance Native App — SELF-CONTAINED setup script
 -- Data is bundled in the package (SHARED_DATA). No consumer references.
 -- Powers the SAP_FINANCE_360 Cortex Analyst semantic view (the same
 -- model behind the account-level SAP_FINANCE_360_AGENT).
@@ -92,7 +92,7 @@ CREATE OR REPLACE SEMANTIC VIEW app_data.SAP_FINANCE_360
     AR.AVG_DSO as AVG(AR.DAYS_TO_PAY) comment='Average days sales outstanding',
     AR.INVOICE_COUNT as COUNT(AR.OPENAMOUNT) comment='Number of AR invoices'
   )
-  comment='SAP BDC Finance 360 semantic model covering journal entries, cost centers, profit centers, and accounts receivable aging (bundled with the Native App).';
+  comment='SAP BDC Finance semantic model covering journal entries, cost centers, profit centers, and accounts receivable aging (bundled with the Native App).';
 GRANT SELECT ON SEMANTIC VIEW app_data.SAP_FINANCE_360 TO APPLICATION ROLE app_public;
 
 -- Record the semantic view FQN for the container's Analyst page.

@@ -91,7 +91,7 @@ reads, are refreshed only by whatever queries them directly.
 ### Supply chain ontology
 
 The sibling asset in this family models **metadata about SAP data products** —
-which entities exist, how they are annotated, how they associate. Finance 360
+which entities exist, how they are annotated, how they associate. Finance
 models **transactional finance data**. The two do not overlap and neither
 subsumes the other.
 

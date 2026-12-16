@@ -1,4 +1,4 @@
-# Demo Guide — SAP BDC Finance 360
+# Demo Guide — SAP BDC Finance
 
 A ~10-minute flow showing how the Snowflake × SAP Business Data Cloud
 partnership turns locked-up SAP finance data into a live, AI-powered app.

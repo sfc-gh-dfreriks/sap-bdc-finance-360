@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Extract every figure the Finance 360 deliverables quote, with its provenance.
+"""Extract every figure the Finance deliverables quote, with its provenance.
 
 Nothing in the kit, deck or docs is transcribed by hand. Each figure is pulled
 live from the account here and stamped with the query that produced it, so a

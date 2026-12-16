@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""SAP Finance 360 — SE presales overview deck (10 slides).
+"""SAP Finance — SE presales overview deck (10 slides).
 
 Ten slides an SE can drop straight into their own deck. Every figure is read
 from /tmp/finance_facts.json (written by finance_facts.py against the live
@@ -184,7 +184,7 @@ def shot_slide(prs, title, shot, blurb, kpis, footnote, caveat=None):
 # ───────────────────────────── slides ─────────────────────────────
 def s01_cover(prs, f):
     slide = prs.slides.add_slide(prs.slide_layouts[L_COVER])
-    K.set_ph(slide, 3, "SAP Finance 360")
+    K.set_ph(slide, 3, "SAP Finance")
     K.set_ph(slide, 0, "SAP financial data in Snowflake, with no pipeline to build")
     K.set_ph(slide, 2, (
         f"{f['l1_views']} views · {f['dynamic_table_count']} dynamic tables · "

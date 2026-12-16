@@ -1,4 +1,4 @@
-# Use Cases — SAP BDC Finance 360
+# Use Cases — SAP BDC Finance
 
 > Record-to-report and order-to-cash visibility over SAP general ledger, cost/profit center and receivables data products.
 

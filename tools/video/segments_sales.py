@@ -1,4 +1,4 @@
-"""Script for the SAP Sales 360 narrated walkthrough.
+"""Script for the SAP Sales narrated walkthrough.
 
 One entry per beat. Each carries the narration (which sets the segment's length),
 the caption card copy, and the actions that put the app in the right state.
@@ -15,7 +15,7 @@ minutes and neither survives being discovered rather than disclosed:
   * The open pipeline is ENTIRELY past due. All 3,201 open opportunities have a
     close date in the past and not one has a future date. That is a demo-data
     artifact, and it means the forecast page shows method, not a real forecast.
-  * L1 here is NOT zero-copy. Unlike Finance 360's six passthrough views, Sales
+  * L1 here is NOT zero-copy. Unlike Finance's six passthrough views, Sales
     360's L1 is 31 materialised plain tables, and 1,437,370 rows are duplicated
     between L1 and L2. It works, but it is a copy, and it should be called one.
 
@@ -47,7 +47,7 @@ SEGMENTS = [
             "quota to cover. [[slnc 350]] Pipeline, quota, forecast and customer "
             "health, in one place."
         ),
-        popup=dict(title="SAP Sales 360", figure="3,774 opportunities",
+        popup=dict(title="SAP Sales", figure="3,774 opportunities",
                    body="Eight reps carrying $229,988,389 of quota — pipeline, "
                         "health and forecast over SAP CRM data in Snowflake."),
     ),
@@ -55,14 +55,14 @@ SEGMENTS = [
         id="01_scale", page="dashboard", actions=[("wait", 1200)],
         narration=(
             "And one architectural note up front, because it differs from our "
-            "finance application. [[slnc 400]] Sales 360's landing layer is thirty-one "
+            "finance application. [[slnc 400]] Sales's landing layer is thirty-one "
             "materialised tables — about two and a half million rows. [[slnc 350]] "
             "That's a copy, not a passthrough view. It performs well, but I'm going "
             "to call it what it is."
         ),
         popup=dict(title="L1 is materialised, not zero-copy",
                    figure="31 tables · 2.55M rows",
-                   body="Unlike Finance 360's six passthrough views, this L1 is a "
+                   body="Unlike Finance's six passthrough views, this L1 is a "
                         "physical copy. 1,437,370 rows are duplicated into L2."),
     ),
 
@@ -186,7 +186,7 @@ SEGMENTS = [
         ),
         popup=dict(title="What to fix first",
                    figure="2 known gaps",
-                   body="Make L1 zero-copy like Finance 360, and regenerate open "
+                   body="Make L1 zero-copy like Finance, and regenerate open "
                         "opportunity close dates. The rest is demo-ready."),
     ),
 ]

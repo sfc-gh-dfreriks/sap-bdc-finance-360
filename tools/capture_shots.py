@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Capture one screenshot per application page, for the decks and the video.
 
-Shared by the Finance 360 and Sales 360 asset builders. Point it at a running
+Shared by the Finance and Sales asset builders. Point it at a running
 React app and it walks the sidebar, waiting for each page's data to arrive before
 it shoots.
 

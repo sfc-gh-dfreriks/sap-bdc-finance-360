@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Finance 360 per-persona demo scripts.
+"""Build the Finance per-persona demo scripts.
 
     ~/Documents/SAP/Finance_360_Presales_Kit/02_Demo_Scripts_by_Persona.docx
 
@@ -145,7 +145,7 @@ def avoid(doc, items):
 
 def cover(doc, F):
     for text_, size, bold, color, after in (
-        ("SAP Finance 360", 22, True, SAP_NAVY, 2),
+        ("SAP Finance", 22, True, SAP_NAVY, 2),
         ("Demo scripts by persona", 12, False, SNOW_BLUE, 2),
         (f"{DATE}  ·  figures verified {F['verified_on']}  ·  {F['app_url']}",
          9, False, GREY, 14),

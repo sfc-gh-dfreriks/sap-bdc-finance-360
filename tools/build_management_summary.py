@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Finance 360 management summary.
+"""Build the Finance management summary.
 
     ~/Documents/SAP/Finance_360_Presales_Kit/01_Management_Summary.docx
 
@@ -401,7 +401,7 @@ def main():
 
     title_block(
         doc,
-        "SAP Finance 360",
+        "SAP Finance",
         "Finance reporting on SAP Business Data Cloud and Snowflake, without moving the data",
         f"Management summary  ·  {DATE}  ·  figures verified {F['verified_on']}",
     )

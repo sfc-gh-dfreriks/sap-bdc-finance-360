@@ -1,4 +1,4 @@
-# SAP BDC Finance 360
+# SAP BDC Finance
 
 A reference implementation showing how to turn **SAP Business Data Cloud (BDC)
 Standard Data Products** into a live, AI-powered finance analytics app on

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Bundle the 9 Finance 360 tables into an application package's SHARED_DATA
+Bundle the 9 Finance tables into an application package's SHARED_DATA
 schema so the Native App is fully self-contained (no consumer references).
 
 Two modes:

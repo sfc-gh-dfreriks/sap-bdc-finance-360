@@ -1,4 +1,4 @@
-"""Script for the SAP Finance 360 narrated walkthrough.
+"""Script for the SAP Finance narrated walkthrough.
 
 One entry per beat. Each carries the narration (which sets the segment's length),
 the caption card copy, and the actions that put the app in the right state.
@@ -46,7 +46,7 @@ SEGMENTS = [
             "receivables — and two and a quarter billion dollars of revenue. "
             "[[slnc 350]] No extract, no pipeline, no copy."
         ),
-        popup=dict(title="SAP Finance 360", figure="$2.25B revenue",
+        popup=dict(title="SAP Finance", figure="$2.25B revenue",
                    body="Three company codes across GL, AP, AR and profitability — "
                         "read live from an SAP BDC share."),
     ),

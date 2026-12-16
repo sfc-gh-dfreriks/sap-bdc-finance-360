@@ -55,4 +55,4 @@ create or replace semantic view SAP_FINANCE_360.ANALYTICS.SAP_FINANCE_360
 		AR.AVG_DSO as AVG(AR.DAYS_TO_PAY) comment='Average days sales outstanding',
 		AR.INVOICE_COUNT as COUNT(AR.OPENAMOUNT) comment='Number of AR invoices'
 	)
-	comment='SAP BDC Finance 360 semantic model covering journal entries, cost centers, profit centers, and accounts receivable aging.';
+	comment='SAP BDC Finance semantic model covering journal entries, cost centers, profit centers, and accounts receivable aging.';

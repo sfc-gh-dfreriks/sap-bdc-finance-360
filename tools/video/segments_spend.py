@@ -1,4 +1,4 @@
-"""Script for the SAP Spend 360 narrated walkthrough.
+"""Script for the SAP Spend narrated walkthrough.
 
 One entry per beat. Each carries the narration (which sets the segment's length),
 the caption card copy, and the actions that put the app in the right state.
@@ -41,7 +41,7 @@ SEGMENTS = [
             "buying in dollars, euros and yen, and about four point seven million dollars "
             "of spend across three thousand P O lines."
         ),
-        popup=dict(title="SAP Spend 360", figure="$4.69M",
+        popup=dict(title="SAP Spend", figure="$4.69M",
                    body="3,000 PO lines across US, EU and Japan operations, "
                         "shown in USD."),
     ),
@@ -186,7 +186,7 @@ SEGMENTS = [
             "[[slnc 400]] Install it from the internal marketplace in your region, and "
             "you can run this demo today."
         ),
-        popup=dict(title="SAP Spend 360", figure="3 regions",
+        popup=dict(title="SAP Spend", figure="3 regions",
                    body="Native App listing SPEND_360_ORG, published in three regions."),
     ),
 ]

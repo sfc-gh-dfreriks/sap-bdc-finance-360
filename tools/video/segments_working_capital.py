@@ -1,4 +1,4 @@
-"""Script for the SAP Working Capital 360 narrated walkthrough.
+"""Script for the SAP Working Capital narrated walkthrough.
 
 One entry per beat. Each carries the narration (which sets the segment's length),
 the caption card copy, and the actions that put the app in the right state.
@@ -41,7 +41,7 @@ SEGMENTS = [
             "our cash conversion cycle get longer? [[slnc 400]] Three companies, in the "
             "U S, Europe and Japan, with every figure shown in U S dollars."
         ),
-        popup=dict(title="SAP Working Capital 360", figure="3 companies",
+        popup=dict(title="SAP Working Capital", figure="3 companies",
                    body="US, EU and Japan operations. USD at fixed illustrative FX."),
     ),
     dict(
@@ -190,7 +190,7 @@ SEGMENTS = [
             "and open to plain English questions. [[slnc 400]] Install it from the "
             "internal marketplace, or try the public demo."
         ),
-        popup=dict(title="SAP Working Capital 360", figure="Native App",
+        popup=dict(title="SAP Working Capital", figure="Native App",
                    body="Listing WORKING_CAPITAL_360_ORG (US West 2) "
                         "and a public GitHub Pages demo."),
     ),

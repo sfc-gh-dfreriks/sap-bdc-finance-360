@@ -7,8 +7,8 @@
 -- =====================================================================
 
 CREATE OR REPLACE AGENT SAP_FINANCE_360.ANALYTICS.SAP_FINANCE_360_AGENT
-WITH PROFILE='{"display_name":"SAP Finance 360 Analyst","color":"blue"}'
-COMMENT='Cortex Agent for SAP Finance 360 natural language analytics. Answers questions about revenue, expenses, GL postings, cost centers, profit centers, and accounts receivable aging using the SAP_FINANCE_360 semantic view.'
+WITH PROFILE='{"display_name":"SAP Finance Analyst","color":"blue"}'
+COMMENT='Cortex Agent for SAP Finance natural language analytics. Answers questions about revenue, expenses, GL postings, cost centers, profit centers, and accounts receivable aging using the SAP_FINANCE_360 semantic view.'
 FROM SPECIFICATION $$
 {
   "models": {"orchestration": "auto"},
@@ -28,7 +28,7 @@ FROM SPECIFICATION $$
     ]
   },
   "tools": [
-    {"tool_spec": {"type": "cortex_analyst_text_to_sql", "name": "SAP_Finance360_Analyst", "description": "Converts natural language finance questions into SQL against the SAP Finance 360 semantic view. Covers revenue, expenses, GL postings, cost centers, profit centers, segments, and accounts receivable aging (open amounts, DSO, aging buckets)."}}
+    {"tool_spec": {"type": "cortex_analyst_text_to_sql", "name": "SAP_Finance360_Analyst", "description": "Converts natural language finance questions into SQL against the SAP Finance semantic view. Covers revenue, expenses, GL postings, cost centers, profit centers, segments, and accounts receivable aging (open amounts, DSO, aging buckets)."}}
   ],
   "skills": [],
   "tool_resources": {

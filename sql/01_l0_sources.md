@@ -1,7 +1,7 @@
 # L0 — SAP BDC Standard Data Products (raw / bronze)
 
 The **L0 (bronze)** layer is the set of **SAP Business Data Cloud Standard Data
-Products** shared into Snowflake with **zero copy, no ETL**. Finance 360 consumes
+Products** shared into Snowflake with **zero copy, no ETL**. Finance consumes
 six standard products in the `BDCCONNECT` schema of each shared database:
 
 | L0 Source Database | Schema | Object | SAP Meaning |

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Build the SAP Finance 360 presales kit documents.
+"""Build the SAP Finance presales kit documents.
 
-Mirrors the Supply Chain 360 kit so the two read as a set:
+Mirrors the Supply Chain kit so the two read as a set:
 
     00_START_HERE.docx               what is in the kit and which file to open
     03_SE_Quick_Start.docx           positioning, demo path, objections
@@ -138,7 +138,7 @@ def provenance_table(doc, F):
 def build_start_here(F):
     doc = Document()
     setup_page(doc)
-    title_block(doc, "SAP Finance 360", "Presales kit — start here",
+    title_block(doc, "SAP Finance", "Presales kit — start here",
                 f"{DATE} · verified against account {F['account']} · {F['region']}")
 
     body(doc,
@@ -189,7 +189,7 @@ def build_start_here(F):
 
     h1(doc, "The companion kit")
     body(doc,
-         "Supply Chain 360 is the sibling asset set and reads the same way — same "
+         "Supply Chain is the sibling asset set and reads the same way — same "
          "branding, same file numbering, same medallion pattern over a different SAP "
          "domain. If you are showing a customer both, present them as one platform "
          "story with two domains, not two products.")
@@ -207,7 +207,7 @@ def build_start_here(F):
 def build_quick_start(F):
     doc = Document()
     setup_page(doc)
-    title_block(doc, "SE Quick Start", "SAP Finance 360",
+    title_block(doc, "SE Quick Start", "SAP Finance",
                 f"{DATE} · a ten-minute path, and what to say")
 
     h1(doc, "Positioning, in three sentences")
@@ -262,7 +262,7 @@ def build_quick_start(F):
             f"**{', '.join(F['analyst_not_covered'])} are not in it**, so anything "
             f"about payables, GL balances or the P&L summary will fail in front of "
             f"the customer. It also ships with {M['verified_queries']} verified "
-            f"queries, so phrasing matters more than it does on Supply Chain 360.")
+            f"queries, so phrasing matters more than it does on Supply Chain.")
 
     h2(doc, "The closing line")
     callout(doc, "Say:",
@@ -314,7 +314,7 @@ def build_quick_start(F):
 def build_architecture(F):
     doc = Document()
     setup_page(doc)
-    title_block(doc, "Architecture and Install", "SAP Finance 360",
+    title_block(doc, "Architecture and Install", "SAP Finance",
                 f"{DATE} · the medallion stack and how to stand it up")
 
     h1(doc, "The stack")
@@ -434,7 +434,7 @@ def build_architecture(F):
 def build_setup(F):
     doc = Document()
     setup_page(doc)
-    title_block(doc, "Setup and Access", "SAP Finance 360",
+    title_block(doc, "Setup and Access", "SAP Finance",
                 f"{DATE} · how to get in, and how to stand it up")
 
     h1(doc, "Pick your route")
@@ -450,7 +450,7 @@ def build_setup(F):
     ], [1.5, 2.3, 3.1], zebra=True)
     body(doc,
          "Only the North America deployment was verified in this pass — its URL came "
-         "from `CALL FINANCE_360_APP.CORE.APP_URL()` on the account. Supply Chain 360 "
+         "from `CALL FINANCE_360_APP.CORE.APP_URL()` on the account. Supply Chain "
          "additionally lists EMEA and APAC; the equivalent Finance deployments in "
          "those regions were **not** confirmed here, so they are deliberately not "
          "listed rather than assumed.", color=RED)
@@ -492,7 +492,7 @@ def main() -> int:
     KIT.mkdir(parents=True, exist_ok=True)
     built = [build_start_here(F), build_quick_start(F),
              build_architecture(F), build_setup(F)]
-    print(f"Finance 360 presales kit -> {KIT}")
+    print(f"Finance presales kit -> {KIT}")
     for p in built:
         print(f"  {p.name:34s} {p.stat().st_size / 1024:6.0f} KB")
     print(f"\nfigures verified {F['verified_on']} against account {F['account']}")

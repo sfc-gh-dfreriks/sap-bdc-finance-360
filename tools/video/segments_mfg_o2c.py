@@ -266,3 +266,17 @@ SEGMENTS = [
                    body="ECC, S/4HANA, BW or BDC, with Salesforce, carrier, AR automation and bank feeds."),
     ),
 ]
+
+
+# ------------------------------------------------------------------ Ontology & scenarios (shared chapter)
+_ONT = F["scenarios"]; _P = _ONT["presets"]["default-top"]
+from segments_ontology import NAV_ONTOLOGY, chapter  # noqa: E402
+
+NAV.update(NAV_ONTOLOGY)
+_at = next(i for i, s in enumerate(SEGMENTS) if s["page"] in ("sources", "data-sources"))
+SEGMENTS[_at:_at] = chapter(
+    "08", domain='Orders to Cash', nodes=_ONT["ontology"]["nodes"], relationships=_ONT["ontology"]["relationships"],
+    actions_spoken='credit holds, delivery blocks, billing blocks and dunning levels',
+    preset_label=_P["label"], shock_spoken=f"{_P['label'].split(': ')[1].replace('LLC', 'L L C')}, one of the largest customers, defaults, [[slnc 200]] and half of what it owes is lost.", hit_spoken="the customer's open receivables and orders first, [[slnc 200]] then the plants holding its backlog.",
+    at_risk=_P["plan"]["exposureUsd"], protected_pct=_P["plan"]["protectedPct"], plan_spoken='a credit hold on the customer, and a delivery block on its open orders.',
+    money=money, pct=pct, fig=fig, words=words)

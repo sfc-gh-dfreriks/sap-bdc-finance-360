@@ -239,3 +239,17 @@ SEGMENTS = [
         "Working capital: one view", fig(REL), "20 pages · ECC, S/4HANA or BDC · Snowflake, dbt and Cortex.",
         actions=[("scroll", -3000), ("wait", 800)]),
 ]
+
+
+# ------------------------------------------------------------------ Ontology & scenarios (shared chapter)
+_ONT = F["scenarios"]; _P = _ONT["presets"]["dso-br01"]
+from segments_ontology import NAV_ONTOLOGY, chapter  # noqa: E402
+
+NAV.update(NAV_ONTOLOGY)
+_at = next(i for i, s in enumerate(SEGMENTS) if s["page"] in ("sources", "data-sources"))
+SEGMENTS[_at:_at] = chapter(
+    "85", domain='Working Capital Enterprise', nodes=_ONT["ontology"]["nodes"], relationships=_ONT["ontology"]["relationships"],
+    actions_spoken='payment terms changes, dunning, payment blocks and safety stock',
+    preset_label=_P["label"], shock_spoken="Customers of B R zero one start paying twenty days later.", hit_spoken="cash tied up in B R zero one receivables, [[slnc 200]] then the cash conversion cycle, [[slnc 150]] then liquidity.",
+    at_risk=_P["plan"]["exposureUsd"], protected_pct=_P["plan"]["protectedPct"], plan_spoken='changing the payment terms of the customers that slipped.',
+    money=money, pct=pct, fig=fig, words=words)

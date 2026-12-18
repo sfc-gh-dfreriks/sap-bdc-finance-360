@@ -289,3 +289,17 @@ SEGMENTS = [
         ),
     ),
 ]
+
+
+# ------------------------------------------------------------------ Ontology & scenarios (shared chapter)
+_P = F["scenarios"][0]
+from segments_ontology import NAV_ONTOLOGY, chapter  # noqa: E402
+
+NAV.update(NAV_ONTOLOGY)
+_at = next(i for i, s in enumerate(SEGMENTS) if s["page"] in ("sources", "data-sources"))
+SEGMENTS[_at:_at] = chapter(
+    "09", domain='Procure to Pay Enterprise', nodes=F["ontology"]["nodes"], relationships=F["ontology"]["relationships"],
+    actions_spoken='rerouting purchase orders under contract, payment blocks and supplier blocks',
+    preset_label=_P["label"], shock_spoken="Crescent Pacific Components, a key supplier, fails for sixty days.", hit_spoken="the six plants it supplies, [[slnc 150]] the open purchase orders past each category's buffer, [[slnc 150]] and invoices for goods that may not come.",
+    at_risk=_P["at_risk_usd"], protected_pct=_P["protected_pct"], plan_spoken='rerouting open purchase orders to a contracted alternate, payment blocks on its unpaid invoices, and supplier blocks where every line has an alternate.',
+    money=money, pct=pct, fig=fig, words=words)

@@ -411,3 +411,17 @@ SEGMENTS = [
         "Six use cases · 20 pages · ECC, S/4HANA or BDC · Snowflake, dbt and Cortex.",
         actions=[("scroll", -3000), ("wait", 800)]),
 ]
+
+
+# ------------------------------------------------------------------ Ontology & scenarios (shared chapter)
+_ONT = F["scenarios"]; _P = _ONT["presets"]["default-100001"]
+from segments_ontology import NAV_ONTOLOGY, chapter  # noqa: E402
+
+NAV.update(NAV_ONTOLOGY)
+_at = next(i for i, s in enumerate(SEGMENTS) if s["page"] in ("sources", "data-sources"))
+SEGMENTS[_at:_at] = chapter(
+    "85", domain='Finance Enterprise', nodes=_ONT["ontology"]["nodes"], relationships=_ONT["ontology"]["relationships"],
+    actions_spoken='adjusting journals, credit limits and blocks, payment blocks and intercompany funding',
+    preset_label=_P["label"], shock_spoken="Ridgeline Industrial Supply, the customer with the most overdue receivables, defaults.", hit_spoken="its open receivables in each company that sells to it, [[slnc 200]] then the group's provisions and earnings.",
+    at_risk=_P["plan"]["exposureUsd"], protected_pct=_P["plan"]["protectedPct"], plan_spoken='credit limits and blocks in the companies that sell to it, and adjusting journals for the provision.',
+    money=money, pct=pct, fig=fig, words=words)
